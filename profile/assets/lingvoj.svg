@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 360" width="540" height="360" role="img" aria-labelledby="t">
+<title id="t">Lingvoj de la kodo</title>
+<rect width="540" height="360" rx="14" fill="#06130b"/>
+<rect x="0.5" y="0.5" width="539" height="359" rx="14" fill="#0c2415" stroke="#1d6b3b"/>
+<polygon points="30.00,18.00 32.47,25.60 40.46,25.60 34.00,30.30 36.47,37.90 30.00,33.20 23.53,37.90 26.00,30.30 19.54,25.60 27.53,25.60" fill="#19c25a"/>
+<text x="52" y="36" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#f2fff6">Lingvoj de la kodo</text>
+<text x="518" y="35" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" text-anchor="end" fill="#8dbf9f">laŭ bajtoj</text>
+<line x1="22" y1="54" x2="518" y2="54" stroke="#1d6b3b"/>
+<clipPath id="r"><rect x="22" y="76" width="496" height="16" rx="8"/></clipPath><g clip-path="url(#r)"><rect x="22.00" y="76" width="443.83" height="16" fill="#3178c6"/>
+<rect x="465.83" y="76" width="23.09" height="16" fill="#f1e05a"/>
+<rect x="488.92" y="76" width="17.21" height="16" fill="#e34c26"/>
+<rect x="506.13" y="76" width="4.20" height="16" fill="#a26bff"/>
+<rect x="510.33" y="76" width="3.81" height="16" fill="#4b8bbe"/>
+<rect x="514.14" y="76" width="2.84" height="16" fill="#89e051"/>
+<rect x="516.98" y="76" width="1.03" height="16" fill="#2d6bd6"/></g>
+<circle cx="32" cy="121" r="6" fill="#3178c6"/>
+<text x="50" y="126" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#f2fff6">TypeScript</text>
+<text x="518" y="126" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" text-anchor="end" fill="#8dbf9f">89,5%</text>
+<circle cx="32" cy="155" r="6" fill="#f1e05a"/>
+<text x="50" y="160" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#f2fff6">JavaScript</text>
+<text x="518" y="160" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" text-anchor="end" fill="#8dbf9f">4,7%</text>
+<circle cx="32" cy="189" r="6" fill="#e34c26"/>
+<text x="50" y="194" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#f2fff6">HTML</text>
+<text x="518" y="194" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" text-anchor="end" fill="#8dbf9f">3,5%</text>
+<circle cx="32" cy="223" r="6" fill="#a26bff"/>
+<text x="50" y="228" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#f2fff6">CSS</text>
+<text x="518" y="228" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" text-anchor="end" fill="#8dbf9f">0,8%</text>
+<circle cx="32" cy="257" r="6" fill="#4b8bbe"/>
+<text x="50" y="262" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#f2fff6">Python</text>
+<text x="518" y="262" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" text-anchor="end" fill="#8dbf9f">0,8%</text>
+<circle cx="32" cy="291" r="6" fill="#89e051"/>
+<text x="50" y="296" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#f2fff6">Shell</text>
+<text x="518" y="296" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" text-anchor="end" fill="#8dbf9f">0,6%</text>
+<circle cx="32" cy="325" r="6" fill="#2d6bd6"/>
+<text x="50" y="330" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#f2fff6">PowerShell</text>
+<text x="518" y="330" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" text-anchor="end" fill="#8dbf9f">0,2%</text>
+</svg>

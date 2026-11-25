@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 220" width="1100" height="220" role="img" aria-labelledby="t">
+<title id="t">Historio</title>
+<rect width="1100" height="220" rx="14" fill="#06130b"/>
+<rect x="0.5" y="0.5" width="1099" height="219" rx="14" fill="#0c2415" stroke="#1d6b3b"/>
+<polygon points="30.00,18.00 32.47,25.60 40.46,25.60 34.00,30.30 36.47,37.90 30.00,33.20 23.53,37.90 26.00,30.30 19.54,25.60 27.53,25.60" fill="#19c25a"/>
+<text x="52" y="36" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#f2fff6">Historio</text>
+<text x="1078" y="35" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" text-anchor="end" fill="#8dbf9f">de Zamenhof ĝis hodiaŭ</text>
+<line x1="22" y1="54" x2="1078" y2="54" stroke="#1d6b3b"/>
+<line x1="110" y1="118" x2="990" y2="118" stroke="#1d6b3b" stroke-width="3"/>
+<circle cx="110" cy="118" r="9" fill="#4da3ff"/>
+<text x="110" y="92" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="800" text-anchor="middle" fill="#4da3ff">1859</text>
+<text x="110" y="158" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" text-anchor="middle" fill="#f2fff6">Naskiĝas L. L. Zamenhof</text>
+<text x="110" y="180" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#8dbf9f">en Białystok</text>
+<circle cx="330" cy="118" r="9" fill="#19c25a"/>
+<text x="330" y="92" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="800" text-anchor="middle" fill="#19c25a">1887</text>
+<text x="330" y="158" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" text-anchor="middle" fill="#f2fff6">Unua Libro</text>
+<text x="330" y="180" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#8dbf9f">la lingvo aperas</text>
+<circle cx="550" cy="118" r="9" fill="#f5a623"/>
+<text x="550" y="92" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="800" text-anchor="middle" fill="#f5a623">1905</text>
+<text x="550" y="158" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" text-anchor="middle" fill="#f2fff6">Unua Universala Kongreso</text>
+<text x="550" y="180" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#8dbf9f">Boulogne-sur-Mer · 688 homoj</text>
+<circle cx="770" cy="118" r="9" fill="#b894ff"/>
+<text x="770" y="92" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="800" text-anchor="middle" fill="#b894ff">1908</text>
+<text x="770" y="158" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" text-anchor="middle" fill="#f2fff6">Fondiĝas UEA</text>
+<text x="770" y="180" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#8dbf9f">Universala Esperanto-Asocio</text>
+<circle cx="990" cy="118" r="9" fill="#f5c542"/>
+<text x="990" y="92" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="800" text-anchor="middle" fill="#f5c542">2021</text>
+<text x="990" y="158" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" text-anchor="middle" fill="#f2fff6">Esperanta Skanaduko</text>
+<text x="990" y="180" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#8dbf9f">fondiĝas en GitHub</text>
+</svg>

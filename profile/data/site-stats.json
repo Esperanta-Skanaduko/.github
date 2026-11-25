@@ -1,0 +1,25 @@
+{
+  "stars": 1,
+  "forks": 0,
+  "commits": 225,
+  "contributors": 2,
+  "createdAt": "2021-03-14T06:41:47Z",
+  "orgCreatedAt": "2021-03-13T03:45:22Z",
+  "languages": {
+    "TypeScript": 1004352,
+    "JavaScript": 52243,
+    "HTML": 38946,
+    "CSS": 9506,
+    "Python": 8613,
+    "Shell": 6424,
+    "PowerShell": 2333
+  },
+  "booksByLanguage": {
+    "cs": 1,
+    "de": 1,
+    "en": 7,
+    "eo": 19,
+    "nl": 1
+  },
+  "resources": 91
+}

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 392" width="540" height="392" role="img" aria-labelledby="t">
+<title id="t">La retejo en ciferoj</title>
+<rect width="540" height="392" rx="14" fill="#06130b"/>
+<rect x="0.5" y="0.5" width="539" height="391" rx="14" fill="#0c2415" stroke="#1d6b3b"/>
+<polygon points="30.00,18.00 32.47,25.60 40.46,25.60 34.00,30.30 36.47,37.90 30.00,33.20 23.53,37.90 26.00,30.30 19.54,25.60 27.53,25.60" fill="#19c25a"/>
+<text x="52" y="36" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#f2fff6">La retejo en ciferoj</text>
+<text x="518" y="35" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" text-anchor="end" fill="#8dbf9f">esperantaskanaduko.com</text>
+<line x1="22" y1="54" x2="518" y2="54" stroke="#1d6b3b"/>
+<rect x="22" y="70" width="242" height="68" rx="10" fill="#123420"/>
+<rect x="22" y="82" width="3" height="44" rx="1.5" fill="#19c25a"/>
+<text x="40" y="107" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" font-weight="800" fill="#19c25a">29</text>
+<text x="40" y="127" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#8dbf9f">senpagaj PDF-libroj</text>
+<rect x="276" y="70" width="242" height="68" rx="10" fill="#123420"/>
+<rect x="276" y="82" width="3" height="44" rx="1.5" fill="#4da3ff"/>
+<text x="294" y="107" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" font-weight="800" fill="#4da3ff">5</text>
+<text x="294" y="127" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#8dbf9f">lingvoj de la libroj</text>
+<rect x="22" y="150" width="242" height="68" rx="10" fill="#123420"/>
+<rect x="22" y="162" width="3" height="44" rx="1.5" fill="#f5a623"/>
+<text x="40" y="187" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" font-weight="800" fill="#f5a623">91</text>
+<text x="40" y="207" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#8dbf9f">kuratoritaj rimedoj</text>
+<rect x="276" y="150" width="242" height="68" rx="10" fill="#123420"/>
+<rect x="276" y="162" width="3" height="44" rx="1.5" fill="#2ee6c5"/>
+<text x="294" y="187" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" font-weight="800" fill="#2ee6c5">225</text>
+<text x="294" y="207" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#8dbf9f">komitaĵoj</text>
+<rect x="22" y="230" width="242" height="68" rx="10" fill="#123420"/>
+<rect x="22" y="242" width="3" height="44" rx="1.5" fill="#b894ff"/>
+<text x="40" y="267" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" font-weight="800" fill="#b894ff">1,1 MB</text>
+<text x="40" y="287" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#8dbf9f">fontkodo</text>
+<rect x="276" y="230" width="242" height="68" rx="10" fill="#123420"/>
+<rect x="276" y="242" width="3" height="44" rx="1.5" fill="#f5c542"/>
+<text x="294" y="267" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" font-weight="800" fill="#f5c542">2</text>
+<text x="294" y="287" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#8dbf9f">kontribuintoj</text>
+<rect x="22" y="310" width="242" height="68" rx="10" fill="#123420"/>
+<rect x="22" y="322" width="3" height="44" rx="1.5" fill="#ff7a7a"/>
+<text x="40" y="347" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" font-weight="800" fill="#ff7a7a">1</text>
+<text x="40" y="367" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#8dbf9f">steloj en GitHub</text>
+<rect x="276" y="310" width="242" height="68" rx="10" fill="#123420"/>
+<rect x="276" y="322" width="3" height="44" rx="1.5" fill="#19c25a"/>
+<text x="294" y="347" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" font-weight="800" fill="#19c25a">5</text>
+<text x="294" y="367" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#8dbf9f">jaroj ekde 2021</text>
+</svg>

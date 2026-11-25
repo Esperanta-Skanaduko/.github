@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 300" width="1100" height="300" role="img" aria-labelledby="t">
+<title id="t">La alfabeto</title>
+<rect width="1100" height="300" rx="14" fill="#06130b"/>
+<rect x="0.5" y="0.5" width="1099" height="299" rx="14" fill="#0c2415" stroke="#1d6b3b"/>
+<polygon points="30.00,18.00 32.47,25.60 40.46,25.60 34.00,30.30 36.47,37.90 30.00,33.20 23.53,37.90 26.00,30.30 19.54,25.60 27.53,25.60" fill="#19c25a"/>
+<text x="52" y="36" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#f2fff6">La alfabeto</text>
+<text x="1078" y="35" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" text-anchor="end" fill="#8dbf9f">28 literoj · unu litero, unu sono</text>
+<line x1="22" y1="54" x2="1078" y2="54" stroke="#1d6b3b"/>
+<rect x="21" y="72" width="70" height="84" rx="10" fill="#0f3d22" stroke="#19c25a" stroke-opacity="0.55"/>
+<text x="56" y="124" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="32" font-weight="700" text-anchor="middle" fill="#19c25a">Aa</text>
+<text x="29" y="89" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#8dbf9f">1</text>
+<rect x="97" y="72" width="70" height="84" rx="10" fill="#123420" stroke="#f2fff6" stroke-opacity="0.55"/>
+<text x="132" y="124" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="32" font-weight="700" text-anchor="middle" fill="#f2fff6">Bb</text>
+<text x="105" y="89" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#8dbf9f">2</text>
+<rect x="173" y="72" width="70" height="84" rx="10" fill="#123420" stroke="#f2fff6" stroke-opacity="0.55"/>
+<text x="208" y="124" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="32" font-weight="700" text-anchor="middle" fill="#f2fff6">Cc</text>
+<text x="181" y="89" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#8dbf9f">3</text>
+<rect x="249" y="72" width="70" height="84" rx="10" fill="#3a3210" stroke="#f5c542" stroke-opacity="0.55"/>
+<text x="284" y="124" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="32" font-weight="700" text-anchor="middle" fill="#f5c542">Ĉĉ</text>
+<text x="257" y="89" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#8dbf9f">4</text>
+<rect x="325" y="72" width="70" height="84" rx="10" fill="#123420" stroke="#f2fff6" stroke-opacity="0.55"/>
+<text x="360" y="124" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="32" font-weight="700" text-anchor="middle" fill="#f2fff6">Dd</text>
+<text x="333" y="89" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#8dbf9f">5</text>
+<rect x="401" y="72" width="70" height="84" rx="10" fill="#0f3d22" stroke="#19c25a" stroke-opacity="0.55"/>
+<text x="436" y="124" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="32" font-weight="700" text-anchor="middle" fill="#19c25a">Ee</text>
+<text x="409" y="89" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#8dbf9f">6</text>
+<rect x="477" y="72" width="70" height="84" rx="10" fill="#123420" stroke="#f2fff6" stroke-opacity="0.55"/>
+<text x="512" y="124" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="32" font-weight="700" text-anchor="middle" fill="#f2fff6">Ff</text>
+<text x="485" y="89" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#8dbf9f">7</text>
+<rect x="553" y="72" width="70" height="84" rx="10" fill="#123420" stroke="#f2fff6" stroke-opacity="0.55"/>
+<text x="588" y="124" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="32" font-weight="700" text-anchor="middle" fill="#f2fff6">Gg</text>
+<text x="561" y="89" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#8dbf9f">8</text>
+<rect x="629" y="72" width="70" height="84" rx="10" fill="#3a3210" stroke="#f5c542" stroke-opacity="0.55"/>
+<text x="664" y="124" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="32" font-weight="700" text-anchor="middle" fill="#f5c542">Ĝĝ</text>
+<text x="637" y="89" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#8dbf9f">9</text>
+<rect x="705" y="72" width="70" height="84" rx="10" fill="#123420" stroke="#f2fff6" stroke-opacity="0.55"/>
+<text x="740" y="124" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="32" font-weight="700" text-anchor="middle" fill="#f2fff6">Hh</text>
+<text x="713" y="89" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#8dbf9f">10</text>
+<rect x="781" y="72" width="70" height="84" rx="10" fill="#3a3210" stroke="#f5c542" stroke-opacity="0.55"/>
+<text x="816" y="124" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="32" font-weight="700" text-anchor="middle" fill="#f5c542">Ĥĥ</text>
+<text x="789" y="89" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#8dbf9f">11</text>
+<rect x="857" y="72" width="70" height="84" rx="10" fill="#0f3d22" stroke="#19c25a" stroke-opacity="0.55"/>
+<text x="892" y="124" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="32" font-weight="700" text-anchor="middle" fill="#19c25a">Ii</text>
+<text x="865" y="89" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#8dbf9f">12</text>
+<rect x="933" y="72" width="70" height="84" rx="10" fill="#123420" stroke="#f2fff6" stroke-opacity="0.55"/>
+<text x="968" y="124" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="32" font-weight="700" text-anchor="middle" fill="#f2fff6">Jj</text>
+<text x="941" y="89" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#8dbf9f">13</text>
+<rect x="1009" y="72" width="70" height="84" rx="10" fill="#3a3210" stroke="#f5c542" stroke-opacity="0.55"/>
+<text x="1044" y="124" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="32" font-weight="700" text-anchor="middle" fill="#f5c542">Ĵĵ</text>
+<text x="1017" y="89" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#8dbf9f">14</text>
+<rect x="21" y="166" width="70" height="84" rx="10" fill="#123420" stroke="#f2fff6" stroke-opacity="0.55"/>
+<text x="56" y="218" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="32" font-weight="700" text-anchor="middle" fill="#f2fff6">Kk</text>
+<text x="29" y="183" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#8dbf9f">15</text>
+<rect x="97" y="166" width="70" height="84" rx="10" fill="#123420" stroke="#f2fff6" stroke-opacity="0.55"/>
+<text x="132" y="218" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="32" font-weight="700" text-anchor="middle" fill="#f2fff6">Ll</text>
+<text x="105" y="183" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#8dbf9f">16</text>
+<rect x="173" y="166" width="70" height="84" rx="10" fill="#123420" stroke="#f2fff6" stroke-opacity="0.55"/>
+<text x="208" y="218" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="32" font-weight="700" text-anchor="middle" fill="#f2fff6">Mm</text>
+<text x="181" y="183" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#8dbf9f">17</text>
+<rect x="249" y="166" width="70" height="84" rx="10" fill="#123420" stroke="#f2fff6" stroke-opacity="0.55"/>
+<text x="284" y="218" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="32" font-weight="700" text-anchor="middle" fill="#f2fff6">Nn</text>
+<text x="257" y="183" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#8dbf9f">18</text>
+<rect x="325" y="166" width="70" height="84" rx="10" fill="#0f3d22" stroke="#19c25a" stroke-opacity="0.55"/>
+<text x="360" y="218" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="32" font-weight="700" text-anchor="middle" fill="#19c25a">Oo</text>
+<text x="333" y="183" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#8dbf9f">19</text>
+<rect x="401" y="166" width="70" height="84" rx="10" fill="#123420" stroke="#f2fff6" stroke-opacity="0.55"/>
+<text x="436" y="218" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="32" font-weight="700" text-anchor="middle" fill="#f2fff6">Pp</text>
+<text x="409" y="183" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#8dbf9f">20</text>
+<rect x="477" y="166" width="70" height="84" rx="10" fill="#123420" stroke="#f2fff6" stroke-opacity="0.55"/>
+<text x="512" y="218" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="32" font-weight="700" text-anchor="middle" fill="#f2fff6">Rr</text>
+<text x="485" y="183" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#8dbf9f">21</text>
+<rect x="553" y="166" width="70" height="84" rx="10" fill="#123420" stroke="#f2fff6" stroke-opacity="0.55"/>
+<text x="588" y="218" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="32" font-weight="700" text-anchor="middle" fill="#f2fff6">Ss</text>
+<text x="561" y="183" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#8dbf9f">22</text>
+<rect x="629" y="166" width="70" height="84" rx="10" fill="#3a3210" stroke="#f5c542" stroke-opacity="0.55"/>
+<text x="664" y="218" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="32" font-weight="700" text-anchor="middle" fill="#f5c542">Ŝŝ</text>
+<text x="637" y="183" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#8dbf9f">23</text>
+<rect x="705" y="166" width="70" height="84" rx="10" fill="#123420" stroke="#f2fff6" stroke-opacity="0.55"/>
+<text x="740" y="218" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="32" font-weight="700" text-anchor="middle" fill="#f2fff6">Tt</text>
+<text x="713" y="183" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#8dbf9f">24</text>
+<rect x="781" y="166" width="70" height="84" rx="10" fill="#0f3d22" stroke="#19c25a" stroke-opacity="0.55"/>
+<text x="816" y="218" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="32" font-weight="700" text-anchor="middle" fill="#19c25a">Uu</text>
+<text x="789" y="183" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#8dbf9f">25</text>
+<rect x="857" y="166" width="70" height="84" rx="10" fill="#3a3210" stroke="#f5c542" stroke-opacity="0.55"/>
+<text x="892" y="218" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="32" font-weight="700" text-anchor="middle" fill="#f5c542">Ŭŭ</text>
+<text x="865" y="183" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#8dbf9f">26</text>
+<rect x="933" y="166" width="70" height="84" rx="10" fill="#123420" stroke="#f2fff6" stroke-opacity="0.55"/>
+<text x="968" y="218" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="32" font-weight="700" text-anchor="middle" fill="#f2fff6">Vv</text>
+<text x="941" y="183" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#8dbf9f">27</text>
+<rect x="1009" y="166" width="70" height="84" rx="10" fill="#123420" stroke="#f2fff6" stroke-opacity="0.55"/>
+<text x="1044" y="218" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="32" font-weight="700" text-anchor="middle" fill="#f2fff6">Zz</text>
+<text x="1017" y="183" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#8dbf9f">28</text>
+<circle cx="30" cy="276" r="6" fill="#19c25a"/><text x="44" y="281" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#8dbf9f">vokaloj</text>
+<circle cx="230" cy="276" r="6" fill="#f2fff6"/><text x="244" y="281" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#8dbf9f">konsonantoj</text>
+<circle cx="430" cy="276" r="6" fill="#f5c542"/><text x="444" y="281" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#8dbf9f">specialaj literoj: ĉ ĝ ĥ ĵ ŝ ŭ</text>
+</svg>

@@ -1,0 +1,51 @@
+name: Update profile
+
+# Refreshes the live statistics cards (Vikipedio en Esperanto) in profile/assets and commits them to main.
+# The site statistics come from a private repository, so they are read from profile/data/site-stats.json here;
+# run `GITHUB_TOKEN=$(gh auth token) node scripts/build-profile.mjs` locally to refresh that snapshot.
+on:
+  schedule:
+    - cron: "23 6 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/**"
+      - ".github/workflows/update-profile.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-profile
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Run tests
+        run: node --test "scripts/profile/*.test.mjs"
+
+      - name: Regenerate cards
+        run: node scripts/build-profile.mjs
+
+      - name: Commit changes
+        run: |
+          if [ -z "$(git status --porcelain -- profile)" ]; then
+            echo "Profile is already up to date."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add profile
+          git commit -m "Update profile statistics"
+          git push origin HEAD:main

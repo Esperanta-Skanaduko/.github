@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 360" width="540" height="360" role="img" aria-labelledby="t">
+<title id="t">Libroj laŭ lingvo</title>
+<rect width="540" height="360" rx="14" fill="#06130b"/>
+<rect x="0.5" y="0.5" width="539" height="359" rx="14" fill="#0c2415" stroke="#1d6b3b"/>
+<polygon points="30.00,18.00 32.47,25.60 40.46,25.60 34.00,30.30 36.47,37.90 30.00,33.20 23.53,37.90 26.00,30.30 19.54,25.60 27.53,25.60" fill="#19c25a"/>
+<text x="52" y="36" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#f2fff6">Libroj laŭ lingvo</text>
+<text x="518" y="35" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" text-anchor="end" fill="#8dbf9f">public/books</text>
+<line x1="22" y1="54" x2="518" y2="54" stroke="#1d6b3b"/>
+<text x="22" y="86" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#8dbf9f">29 libroj en la biblioteko</text>
+<text x="22" y="117" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#f2fff6">Esperanto</text>
+<rect x="130" y="100" width="270" height="24" rx="6" fill="#19c25a"/>
+<text x="408" y="117" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#19c25a">19</text>
+<text x="22" y="161" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#f2fff6">angla</text>
+<rect x="130" y="144" width="99" height="24" rx="6" fill="#4da3ff"/>
+<text x="237" y="161" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#4da3ff">7</text>
+<text x="22" y="205" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#f2fff6">ĉeĥa</text>
+<rect x="130" y="188" width="14" height="24" rx="6" fill="#f5a623"/>
+<text x="152" y="205" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#f5a623">1</text>
+<text x="22" y="249" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#f2fff6">germana</text>
+<rect x="130" y="232" width="14" height="24" rx="6" fill="#b894ff"/>
+<text x="152" y="249" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#b894ff">1</text>
+<text x="22" y="293" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#f2fff6">nederlanda</text>
+<rect x="130" y="276" width="14" height="24" rx="6" fill="#2ee6c5"/>
+<text x="152" y="293" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#2ee6c5">1</text>
+</svg>

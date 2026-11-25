@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 460" width="1100" height="460" role="img" aria-labelledby="t">
+<title id="t">Tabelvortoj</title>
+<rect width="1100" height="460" rx="14" fill="#06130b"/>
+<rect x="0.5" y="0.5" width="1099" height="459" rx="14" fill="#0c2415" stroke="#1d6b3b"/>
+<polygon points="30.00,18.00 32.47,25.60 40.46,25.60 34.00,30.30 36.47,37.90 30.00,33.20 23.53,37.90 26.00,30.30 19.54,25.60 27.53,25.60" fill="#19c25a"/>
+<text x="52" y="36" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#f2fff6">Tabelvortoj</text>
+<text x="1078" y="35" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" text-anchor="end" fill="#8dbf9f">9 × 5 = 45 vortoj</text>
+<line x1="22" y1="54" x2="1078" y2="54" stroke="#1d6b3b"/>
+<rect x="300" y="68" width="148" height="40" rx="8" fill="#4da3ff" fill-opacity="0.18" stroke="#4da3ff" stroke-opacity="0.7"/>
+<text x="374" y="94" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="800" text-anchor="middle" fill="#4da3ff">ki- <tspan font-size="12" font-weight="400" fill="#8dbf9f">demanda</tspan></text>
+<rect x="456" y="68" width="148" height="40" rx="8" fill="#f5a623" fill-opacity="0.18" stroke="#f5a623" stroke-opacity="0.7"/>
+<text x="530" y="94" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="800" text-anchor="middle" fill="#f5a623">ti- <tspan font-size="12" font-weight="400" fill="#8dbf9f">monstra</tspan></text>
+<rect x="612" y="68" width="148" height="40" rx="8" fill="#b894ff" fill-opacity="0.18" stroke="#b894ff" stroke-opacity="0.7"/>
+<text x="686" y="94" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="800" text-anchor="middle" fill="#b894ff">i- <tspan font-size="12" font-weight="400" fill="#8dbf9f">nedifina</tspan></text>
+<rect x="768" y="68" width="148" height="40" rx="8" fill="#2ee6c5" fill-opacity="0.18" stroke="#2ee6c5" stroke-opacity="0.7"/>
+<text x="842" y="94" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="800" text-anchor="middle" fill="#2ee6c5">ĉi- <tspan font-size="12" font-weight="400" fill="#8dbf9f">tuta</tspan></text>
+<rect x="924" y="68" width="148" height="40" rx="8" fill="#ff7a7a" fill-opacity="0.18" stroke="#ff7a7a" stroke-opacity="0.7"/>
+<text x="998" y="94" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="800" text-anchor="middle" fill="#ff7a7a">neni- <tspan font-size="12" font-weight="400" fill="#8dbf9f">nea</tspan></text>
+<rect x="22" y="116" width="1056" height="34" rx="6" fill="#123420" fill-opacity="0.6"/>
+<text x="36" y="139" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="800" fill="#19c25a">-o</text>
+<text x="92" y="139" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#f2fff6">aĵo</text>
+<text x="200" y="139" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#8dbf9f">thing</text>
+<text x="374" y="139" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="600" text-anchor="middle" fill="#4da3ff">kio</text>
+<text x="530" y="139" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="600" text-anchor="middle" fill="#f5a623">tio</text>
+<text x="686" y="139" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="600" text-anchor="middle" fill="#b894ff">io</text>
+<text x="842" y="139" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="600" text-anchor="middle" fill="#2ee6c5">ĉio</text>
+<text x="998" y="139" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="600" text-anchor="middle" fill="#ff7a7a">nenio</text>
+
+<text x="36" y="175" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="800" fill="#19c25a">-u</text>
+<text x="92" y="175" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#f2fff6">individuo</text>
+<text x="200" y="175" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#8dbf9f">one of several</text>
+<text x="374" y="175" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="600" text-anchor="middle" fill="#4da3ff">kiu</text>
+<text x="530" y="175" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="600" text-anchor="middle" fill="#f5a623">tiu</text>
+<text x="686" y="175" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="600" text-anchor="middle" fill="#b894ff">iu</text>
+<text x="842" y="175" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="600" text-anchor="middle" fill="#2ee6c5">ĉiu</text>
+<text x="998" y="175" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="600" text-anchor="middle" fill="#ff7a7a">neniu</text>
+<rect x="22" y="188" width="1056" height="34" rx="6" fill="#123420" fill-opacity="0.6"/>
+<text x="36" y="211" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="800" fill="#19c25a">-a</text>
+<text x="92" y="211" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#f2fff6">eco</text>
+<text x="200" y="211" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#8dbf9f">kind, quality</text>
+<text x="374" y="211" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="600" text-anchor="middle" fill="#4da3ff">kia</text>
+<text x="530" y="211" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="600" text-anchor="middle" fill="#f5a623">tia</text>
+<text x="686" y="211" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="600" text-anchor="middle" fill="#b894ff">ia</text>
+<text x="842" y="211" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="600" text-anchor="middle" fill="#2ee6c5">ĉia</text>
+<text x="998" y="211" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="600" text-anchor="middle" fill="#ff7a7a">nenia</text>
+
+<text x="36" y="247" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="800" fill="#19c25a">-e</text>
+<text x="92" y="247" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#f2fff6">loko</text>
+<text x="200" y="247" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#8dbf9f">place</text>
+<text x="374" y="247" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="600" text-anchor="middle" fill="#4da3ff">kie</text>
+<text x="530" y="247" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="600" text-anchor="middle" fill="#f5a623">tie</text>
+<text x="686" y="247" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="600" text-anchor="middle" fill="#b894ff">ie</text>
+<text x="842" y="247" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="600" text-anchor="middle" fill="#2ee6c5">ĉie</text>
+<text x="998" y="247" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="600" text-anchor="middle" fill="#ff7a7a">nenie</text>
+<rect x="22" y="260" width="1056" height="34" rx="6" fill="#123420" fill-opacity="0.6"/>
+<text x="36" y="283" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="800" fill="#19c25a">-am</text>
+<text x="92" y="283" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#f2fff6">tempo</text>
+<text x="200" y="283" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#8dbf9f">time</text>
+<text x="374" y="283" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="600" text-anchor="middle" fill="#4da3ff">kiam</text>
+<text x="530" y="283" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="600" text-anchor="middle" fill="#f5a623">tiam</text>
+<text x="686" y="283" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="600" text-anchor="middle" fill="#b894ff">iam</text>
+<text x="842" y="283" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="600" text-anchor="middle" fill="#2ee6c5">ĉiam</text>
+<text x="998" y="283" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="600" text-anchor="middle" fill="#ff7a7a">neniam</text>
+
+<text x="36" y="319" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="800" fill="#19c25a">-el</text>
+<text x="92" y="319" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#f2fff6">maniero</text>
+<text x="200" y="319" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#8dbf9f">manner</text>
+<text x="374" y="319" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="600" text-anchor="middle" fill="#4da3ff">kiel</text>
+<text x="530" y="319" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="600" text-anchor="middle" fill="#f5a623">tiel</text>
+<text x="686" y="319" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="600" text-anchor="middle" fill="#b894ff">iel</text>
+<text x="842" y="319" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="600" text-anchor="middle" fill="#2ee6c5">ĉiel</text>
+<text x="998" y="319" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="600" text-anchor="middle" fill="#ff7a7a">neniel</text>
+<rect x="22" y="332" width="1056" height="34" rx="6" fill="#123420" fill-opacity="0.6"/>
+<text x="36" y="355" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="800" fill="#19c25a">-al</text>
+<text x="92" y="355" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#f2fff6">kialo</text>
+<text x="200" y="355" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#8dbf9f">reason</text>
+<text x="374" y="355" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="600" text-anchor="middle" fill="#4da3ff">kial</text>
+<text x="530" y="355" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="600" text-anchor="middle" fill="#f5a623">tial</text>
+<text x="686" y="355" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="600" text-anchor="middle" fill="#b894ff">ial</text>
+<text x="842" y="355" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="600" text-anchor="middle" fill="#2ee6c5">ĉial</text>
+<text x="998" y="355" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="600" text-anchor="middle" fill="#ff7a7a">nenial</text>
+
+<text x="36" y="391" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="800" fill="#19c25a">-om</text>
+<text x="92" y="391" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#f2fff6">kvanto</text>
+<text x="200" y="391" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#8dbf9f">amount</text>
+<text x="374" y="391" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="600" text-anchor="middle" fill="#4da3ff">kiom</text>
+<text x="530" y="391" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="600" text-anchor="middle" fill="#f5a623">tiom</text>
+<text x="686" y="391" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="600" text-anchor="middle" fill="#b894ff">iom</text>
+<text x="842" y="391" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="600" text-anchor="middle" fill="#2ee6c5">ĉiom</text>
+<text x="998" y="391" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="600" text-anchor="middle" fill="#ff7a7a">neniom</text>
+<rect x="22" y="404" width="1056" height="34" rx="6" fill="#123420" fill-opacity="0.6"/>
+<text x="36" y="427" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="800" fill="#19c25a">-es</text>
+<text x="92" y="427" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#f2fff6">posedo</text>
+<text x="200" y="427" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#8dbf9f">possession</text>
+<text x="374" y="427" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="600" text-anchor="middle" fill="#4da3ff">kies</text>
+<text x="530" y="427" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="600" text-anchor="middle" fill="#f5a623">ties</text>
+<text x="686" y="427" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="600" text-anchor="middle" fill="#b894ff">ies</text>
+<text x="842" y="427" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="600" text-anchor="middle" fill="#2ee6c5">ĉies</text>
+<text x="998" y="427" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="600" text-anchor="middle" fill="#ff7a7a">nenies</text>
+</svg>

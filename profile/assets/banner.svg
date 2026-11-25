@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-labelledby="t">
+<title id="t">Esperanta Skanaduko. Eldona grupo por literaturo en Esperanto</title>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#007a2f"/><stop offset="1" stop-color="#03210f"/></linearGradient></defs>
+<rect width="1200" height="300" rx="16" fill="url(#g)"/>
+<polygon points="640.00,33.00 641.57,37.84 646.66,37.84 642.54,40.83 644.11,45.66 640.00,42.67 635.89,45.66 637.46,40.83 633.34,37.84 638.43,37.84" fill="#ffffff" opacity="0.22"/>
+<polygon points="980.00,55.00 981.12,58.45 984.76,58.45 981.82,60.59 982.94,64.05 980.00,61.91 977.06,64.05 978.18,60.59 975.24,58.45 978.88,58.45" fill="#ffffff" opacity="0.22"/>
+<polygon points="1120.00,141.00 1122.02,147.22 1128.56,147.22 1123.27,151.06 1125.29,157.28 1120.00,153.44 1114.71,157.28 1116.73,151.06 1111.44,147.22 1117.98,147.22" fill="#ffffff" opacity="0.22"/>
+<polygon points="760.00,229.00 761.35,233.15 765.71,233.15 762.18,235.71 763.53,239.85 760.00,237.29 756.47,239.85 757.82,235.71 754.29,233.15 758.65,233.15" fill="#ffffff" opacity="0.22"/>
+<polygon points="1040.00,245.00 1041.12,248.45 1044.76,248.45 1041.82,250.59 1042.94,254.05 1040.00,251.91 1037.06,254.05 1038.18,250.59 1035.24,248.45 1038.88,248.45" fill="#ffffff" opacity="0.22"/>
+<polygon points="560.00,266.00 560.90,268.76 563.80,268.76 561.45,270.47 562.35,273.24 560.00,271.53 557.65,273.24 558.55,270.47 556.20,268.76 559.10,268.76" fill="#ffffff" opacity="0.22"/>
+<polygon points="900.00,126.00 900.90,128.76 903.80,128.76 901.45,130.47 902.35,133.24 900.00,131.53 897.65,133.24 898.55,130.47 896.20,128.76 899.10,128.76" fill="#ffffff" opacity="0.22"/>
+<rect x="60" y="60" width="270" height="180" fill="#009900" stroke="#ffffff" stroke-opacity="0.35"/>
+<rect x="60" y="60" width="90" height="90" fill="#ffffff"/>
+<polygon points="105.00,76.00 111.74,96.73 133.53,96.73 115.90,109.54 122.63,130.27 105.00,117.46 87.37,130.27 94.10,109.54 76.47,96.73 98.26,96.73" fill="#009900"/>
+<text x="370" y="132" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="64" font-weight="800" fill="#ffffff">Esperanta Skanaduko</text>
+<text x="372" y="182" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" fill="#d9ffe6">Eldona grupo por literaturo en Esperanto</text>
+<text x="372" y="218" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" fill="#8dd9a8">A publishing group for literature in Esperanto</text>
+</svg>
