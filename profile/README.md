@@ -11,7 +11,7 @@
 
 <table>
 <tr>
-<td width="50%"><img src="https://raw.githubusercontent.com/Esperanta-Skanaduko/.github/main/profile/assets/vikipedio.svg?v=a0c21dc7" alt="Statistikoj de la Vikipedio en Esperanto" width="100%"></td>
+<td width="50%"><img src="https://raw.githubusercontent.com/Esperanta-Skanaduko/.github/main/profile/assets/vikipedio.svg?v=ea88c7a2" alt="Statistikoj de la Vikipedio en Esperanto" width="100%"></td>
 <td width="50%"><img src="https://raw.githubusercontent.com/Esperanta-Skanaduko/.github/main/profile/assets/retejo.svg?v=e7e660ef" alt="Ciferoj pri la retejo esperantaskanaduko.com" width="100%"></td>
 </tr>
 <tr>
