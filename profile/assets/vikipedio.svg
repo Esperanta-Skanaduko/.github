@@ -8,15 +8,15 @@
 <line x1="22" y1="54" x2="518" y2="54" stroke="#1d6b3b"/>
 <rect x="22" y="70" width="242" height="68" rx="10" fill="#123420"/>
 <rect x="22" y="82" width="3" height="44" rx="1.5" fill="#19c25a"/>
-<text x="40" y="107" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" font-weight="800" fill="#19c25a">392 198</text>
+<text x="40" y="107" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" font-weight="800" fill="#19c25a">392 456</text>
 <text x="40" y="127" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#8dbf9f">artikoloj</text>
 <rect x="276" y="70" width="242" height="68" rx="10" fill="#123420"/>
 <rect x="276" y="82" width="3" height="44" rx="1.5" fill="#4da3ff"/>
-<text x="294" y="107" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" font-weight="800" fill="#4da3ff">9 523 056</text>
+<text x="294" y="107" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" font-weight="800" fill="#4da3ff">9 524 326</text>
 <text x="294" y="127" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#8dbf9f">redaktoj</text>
 <rect x="22" y="150" width="242" height="68" rx="10" fill="#123420"/>
 <rect x="22" y="162" width="3" height="44" rx="1.5" fill="#f5a623"/>
-<text x="40" y="187" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" font-weight="800" fill="#f5a623">265 350</text>
+<text x="40" y="187" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" font-weight="800" fill="#f5a623">265 414</text>
 <text x="40" y="207" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#8dbf9f">registritaj uzantoj</text>
 <rect x="276" y="150" width="242" height="68" rx="10" fill="#123420"/>
 <rect x="276" y="162" width="3" height="44" rx="1.5" fill="#2ee6c5"/>
@@ -24,18 +24,18 @@
 <text x="294" y="207" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#8dbf9f">aktivaj uzantoj</text>
 <rect x="22" y="230" width="242" height="68" rx="10" fill="#123420"/>
 <rect x="22" y="242" width="3" height="44" rx="1.5" fill="#b894ff"/>
-<text x="40" y="267" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" font-weight="800" fill="#b894ff">98 375 672</text>
+<text x="40" y="267" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" font-weight="800" fill="#b894ff">98 403 787</text>
 <text x="40" y="287" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#8dbf9f">vortoj en artikoloj</text>
 <rect x="276" y="230" width="242" height="68" rx="10" fill="#123420"/>
 <rect x="276" y="242" width="3" height="44" rx="1.5" fill="#f5c542"/>
-<text x="294" y="267" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" font-weight="800" fill="#f5c542">879 976</text>
+<text x="294" y="267" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" font-weight="800" fill="#f5c542">880 284</text>
 <text x="294" y="287" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#8dbf9f">paĝoj entute</text>
 <rect x="22" y="310" width="242" height="68" rx="10" fill="#123420"/>
 <rect x="22" y="322" width="3" height="44" rx="1.5" fill="#ff7a7a"/>
-<text x="40" y="347" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" font-weight="800" fill="#ff7a7a">19 773</text>
+<text x="40" y="347" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" font-weight="800" fill="#ff7a7a">19 774</text>
 <text x="40" y="367" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#8dbf9f">dosieroj</text>
 <rect x="276" y="310" width="242" height="68" rx="10" fill="#123420"/>
 <rect x="276" y="322" width="3" height="44" rx="1.5" fill="#19c25a"/>
-<text x="294" y="347" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" font-weight="800" fill="#19c25a">11</text>
+<text x="294" y="347" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" font-weight="800" fill="#19c25a">10</text>
 <text x="294" y="367" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#8dbf9f">administrantoj</text>
 </svg>
